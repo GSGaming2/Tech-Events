@@ -4,42 +4,154 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c06b0574-3e0a-46f2-a122-e5e94d554d1e" name="Changes" comment="" />
+    <list default="true" id="c06b0574-3e0a-46f2-a122-e5e94d554d1e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/favicon.ico" beforeDir="false" afterPath="$PROJECT_DIR$/app/favicon.ico" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pnpm-lock.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/file.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/globe.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/next.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/vercel.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/window.svg" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.00000002780655" />
+      <entry key="MS500" value="1.0308197720154175" />
+      <entry key="S2" value="1.418993567334114" />
+      <entry key="S5" value="1.7061397633386215" />
+      <entry key="S10" value="1.8472986817612345" />
+      <entry key="S30" value="2.485337447175903" />
+      <entry key="S60" value="3.7896877328946244" />
+      <entry key="M2" value="6.193115980319619" />
+      <entry key="M5" value="11.26734021685061" />
+      <entry key="M10" value="18.547070287576773" />
+      <entry key="M15" value="25.5498401802461" />
+      <entry key="M30" value="40.063040872855396" />
+      <entry key="H1" value="52.960687043490026" />
+      <entry key="H2" value="66.36442791097524" />
+      <entry key="H4" value="102.32474965229201" />
+      <entry key="D1" value="312.5834815058394" />
+      <entry key="W1" value="421.94378933112006" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.2464353079364674E-253" />
+      <entry key="MS500" value="2.625028050604199E-51" />
+      <entry key="S2" value="2.2635155748289766E-13" />
+      <entry key="S5" value="8.748093071599506E-6" />
+      <entry key="S10" value="0.002957748018629893" />
+      <entry key="S30" value="0.1488462186357958" />
+      <entry key="S60" value="0.5151330590733997" />
+      <entry key="M2" value="1.4633125996346348" />
+      <entry key="M5" value="4.229070815315829" />
+      <entry key="M10" value="8.199392017026035" />
+      <entry key="M15" value="11.316305175326345" />
+      <entry key="M30" value="16.798512672944277" />
+      <entry key="H1" value="21.12447631616366" />
+      <entry key="H2" value="25.284894166285795" />
+      <entry key="H4" value="35.339080623522875" />
+      <entry key="D1" value="88.65879949020663" />
+      <entry key="W1" value="115.40131795687469" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.5743491906518171" />
+      <entry key="MS500" value="0.9215593286294362" />
+      <entry key="S2" value="1.3762554846649273" />
+      <entry key="S5" value="1.6846234633368042" />
+      <entry key="S10" value="1.8378062536574462" />
+      <entry key="S30" value="2.612910803227731" />
+      <entry key="S60" value="4.270497492343141" />
+      <entry key="M2" value="7.609687307461076" />
+      <entry key="M5" value="15.445343483609287" />
+      <entry key="M10" value="26.695216597239288" />
+      <entry key="M15" value="36.816905061638465" />
+      <entry key="M30" value="56.82269325350273" />
+      <entry key="H1" value="74.05983701755548" />
+      <entry key="H2" value="91.63370914451295" />
+      <entry key="H4" value="137.6522579779938" />
+      <entry key="D1" value="401.23672831007235" />
+      <entry key="W1" value="537.3440434131745" />
+    </decayedShown>
+  </component>
+  <component name="PackageJsonUpdateNotifier">
+    <dismissed value="$PROJECT_DIR$/package.json" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8,
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3MLzt2i2FHdHvjKsCgbZRfi2d9u" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/GSG_Elv/WebstormProjects/NextjsDemo",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "node",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/GSG_Elv/WebstormProjects/next-js-demo&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\GSG_Elv\\WebstormProjects\\next-js-demo\\node_modules\\typescript\\lib&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\GSG_Elv\WebstormProjects\next-js-demo\app" />
+      <recent name="C:\Users\GSG_Elv\WebstormProjects\next-js-demo" />
+      <recent name="C:\Users\GSG_Elv\WebstormProjects\next-js-demo\app\(dashboard)" />
+      <recent name="C:\Users\GSG_Elv\WebstormProjects\next-js-demo\app\" />
+      <recent name="C:\Users\GSG_Elv\WebstormProjects\next-js-demo\app\(root)" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -52,6 +164,22 @@
       <updated>1795144849301</updated>
       <workItem from="1795144850896" duration="1197000" />
       <workItem from="1795146192232" duration="276000" />
+      <workItem from="1795146765453" duration="3885000" />
+      <workItem from="1795267545380" duration="7351000" />
+      <workItem from="1795358676127" duration="1327000" />
+      <workItem from="1795362841898" duration="1298000" />
+      <workItem from="1795370055703" duration="3361000" />
+      <workItem from="1795385001307" duration="4299000" />
+      <workItem from="1795616364686" duration="5091000" />
+      <workItem from="1795960620510" duration="266000" />
+      <workItem from="1795961247441" duration="4985000" />
+      <workItem from="1796109609367" duration="1950000" />
+      <workItem from="1796159329874" duration="6982000" />
+      <workItem from="1796280932478" duration="1563000" />
+      <workItem from="1796386571206" duration="5623000" />
+      <workItem from="1796395714665" duration="2143000" />
+      <workItem from="1796420882939" duration="2969000" />
+      <workItem from="1796574342950" duration="2019000" />
     </task>
     <servers />
   </component>
